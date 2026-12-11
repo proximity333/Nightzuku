@@ -437,4 +437,8 @@
     <string name="control_rotate_key_button">Перевипустити</string>
     <string name="control_revoke_button">Відкликати</string>
     <string name="control_copied_toast">Скопійовано</string>
+
+    <!-- Quick Settings tile -->
+    <string name="tile_state_running">Працює</string>
+    <string name="tile_state_stopped">Зупинено</string>
 </resources>

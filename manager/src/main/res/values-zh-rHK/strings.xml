@@ -400,4 +400,8 @@
     <string name="control_rotate_key_button">輪替</string>
     <string name="control_revoke_button">撤銷</string>
     <string name="control_copied_toast">已複製</string>
+
+    <!-- Quick Settings tile -->
+    <string name="tile_state_running">執行中</string>
+    <string name="tile_state_stopped">已停止</string>
 </resources>

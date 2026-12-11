@@ -443,4 +443,8 @@ With %1$s, in any terminal app, you can connect to and interact with the shell r
     <string name="control_rotate_key_button">Rotate</string>
     <string name="control_revoke_button">Revoke</string>
     <string name="control_copied_toast">Copied</string>
+
+    <!-- Quick Settings tile -->
+    <string name="tile_state_running">Running</string>
+    <string name="tile_state_stopped">Stopped</string>
 </resources>
